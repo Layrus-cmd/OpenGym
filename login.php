@@ -1,5 +1,5 @@
 <?php
-
+// LOGIN DE USUARIOS
 session_start();
 
 include("config/conexion.php");

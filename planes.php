@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-
+<!-- PLANES  -->
     <meta charset="UTF-8">
 
     <title>Planes</title>
