@@ -9,7 +9,7 @@ if(!isset($_SESSION['rol']) || $_SESSION['rol'] != "admin"){
 
 include("../config/conexion.php");
 
-/* AGREGAR PLAN */
+// funcion agregar plan
 
 if(isset($_POST['agregar'])){
 

@@ -1,5 +1,5 @@
 <?php
-// LOGIN DE USUARIOS
+// login de usuarios opengym
 session_start();
 
 include("config/conexion.php");

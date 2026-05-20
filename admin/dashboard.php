@@ -70,7 +70,7 @@ $pagos = mysqli_num_rows(
                 </a>
 
             </li>
-
+<!-- dashboard -->
             <li class="nav-item mb-3">
 
                 <a href="planes.php" class="nav-link text-white">

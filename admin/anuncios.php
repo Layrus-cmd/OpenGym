@@ -32,7 +32,7 @@ if(isset($_POST['publicar'])){
     );
 }
 
-/* ELIMINAR */
+// funcion eliminar
 
 if(isset($_GET['eliminar'])){
 

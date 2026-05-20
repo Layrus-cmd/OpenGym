@@ -226,7 +226,7 @@ if($ultimoPago){
             <?php echo $a['contenido']; ?>
 
         </p>
-
+<!-- dashboard socio -->
         <small class="text-secondary">
 
             Publicado por:

@@ -163,7 +163,7 @@ if(isset($_POST['actualizar'])){
                     </option>
 
                 </select>
-
+<!-- editar usuario -->
             </div>
 
             <button
