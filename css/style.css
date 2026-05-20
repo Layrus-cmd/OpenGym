@@ -1,0 +1,100 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    background-color: #121212 !important;
+    color: white !important;
+    min-height: 100vh;
+}
+
+/* CONTENEDORES */
+
+.container,
+.container-fluid{
+
+    background: transparent !important;
+}
+
+/* CARDS */
+
+.card{
+
+    background-color: #1e1e1e !important;
+    color: white !important;
+
+    border: none;
+    border-radius: 15px;
+}
+
+/* TEXTOS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+label,
+small,
+span,
+td,
+th{
+
+    color: white !important;
+}
+
+/* INPUTS */
+
+.form-control,
+.form-select,
+textarea{
+
+    background-color: #2a2a2a !important;
+    color: white !important;
+    border: 1px solid #444 !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus{
+
+    background-color: #2a2a2a !important;
+    color: white !important;
+
+    box-shadow: none !important;
+    border-color: #dc3545 !important;
+}
+
+/* PLACEHOLDER */
+
+::placeholder{
+
+    color: #bbb !important;
+}
+
+/* TABLAS */
+
+.table{
+
+    color: white !important;
+}
+
+/* LINKS */
+
+a{
+
+    text-decoration: none;
+}
+
+/* BOTONES */
+
+.btn-danger{
+
+    border: none;
+}
