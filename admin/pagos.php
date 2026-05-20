@@ -65,7 +65,7 @@ if(isset($_GET['eliminar'])){
 <div class="container mt-5">
 
     <div class="d-flex justify-content-between mb-4">
-
+<!-- gestor de pagos -->
         <h1>
             Gestion de Pagos
         </h1>

@@ -187,7 +187,8 @@
 
 </section>
 
-<!-- FOOTER -->
+<!-- footer -->
+
 
 <footer class="bg-black text-white mt-5 py-4">
 

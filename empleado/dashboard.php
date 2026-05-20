@@ -298,7 +298,7 @@ $pagos = mysqli_query(
                     >
 
                         <?php
-
+// mejora
                         $lista = mysqli_query(
 
                             $conexion,
