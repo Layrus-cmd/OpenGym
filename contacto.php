@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-
+<!-- pagina de contacto -->
     <meta charset="UTF-8">
 
     <title>Contacto</title>

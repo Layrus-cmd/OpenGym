@@ -18,7 +18,7 @@
     <a href="index.php" class="btn btn-danger mb-5">
         Volver
     </a>
-
+<!-- Planes y precios -->
     <h1 class="text-center mb-5">
         Planes y Precios
     </h1>
